@@ -32,3 +32,10 @@ Install [Cobra](https://github.com/spf13/cobra):
 ```bash
 go install github.com/spf13/cobra-cli@latest
 ```
+
+Create your application boilerplate:
+
+```bash
+cobra-cli init .
+```
+
