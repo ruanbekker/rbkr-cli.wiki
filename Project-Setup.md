@@ -50,3 +50,17 @@ Run the app:
 ```bash
 go run main.go
 ```
+
+## Add Tools
+
+Install taskfile:
+
+```bash
+brew install go-task/tap/go-task
+```
+
+List tasks:
+
+```bash
+task --list
+```
