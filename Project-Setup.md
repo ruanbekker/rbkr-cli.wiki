@@ -39,3 +39,14 @@ Create your application boilerplate:
 cobra-cli init .
 ```
 
+Add a subcommand:
+
+```bash
+cobra-cli add net
+```
+
+Run the app:
+
+```bash
+go run main.go
+```
