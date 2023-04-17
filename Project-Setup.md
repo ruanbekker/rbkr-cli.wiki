@@ -26,3 +26,9 @@ First initialise the module:
 ```bash
 go mod init github.com/ruanbekker/rbkr-cli
 ```
+
+Install [Cobra](https://github.com/spf13/cobra):
+
+```bash
+go install github.com/spf13/cobra-cli@latest
+```
